@@ -1,0 +1,72 @@
+// da dove comincio?
+@import "./scss/functions";
+@import "./scss/variables";
+
+$h7-font-size: $font-size-base * 0.8rem;
+$h8-font-size: $font-size-base * 0.6rem;
+$h9-font-size: $font-size-base * 0.4rem;
+$h10-font-size: $font-size-base * 0.2rem;
+
+$new-font-size: (
+  7: $h7-font-size,
+  8: $h8-font-size,
+  9: $h9-font-size,
+  10: $h10-font-size,
+);
+
+$font-sizes: map-merge($font-sizes, $new-font-size);
+
+$new-border-widths: (
+  6: 6px,
+  7: 7px,
+  8: 8px,
+  9: 9px,
+  10: 10px,
+);
+
+$border-widths: map-merge($border-widths, $new-border-widths);
+
+$input-btn-padding-y: 0.75rem;
+$input-btn-padding-x: 2.5rem;
+
+$grid-gutter-width: 0.5rem;
+
+$card-bg: $dark;
+$card-color: $info;
+$card-border-radius: 2rem;
+
+$new-danger: #ff0077;
+$new-info: #00ffea;
+$new-light: #f3eeff;
+$color-1: #5726c3;
+$color-2: #8625a5;
+$color-3: #cb2376;
+
+$new-colors: (
+  "danger": $new-danger,
+  "info": $new-info,
+  "light": $new-light,
+  "epicode-1": $color-1,
+  "epicode-2": $color-2,
+  "epicode-3": $color-3,
+);
+
+$theme-colors: map-merge($theme-colors, $new-colors);
+
+$badge-border-radius: 50rem;
+$input-border-radius: 50rem;
+$btn-border-radius: 50rem;
+
+$new-grid-breakpoints: (
+  3xl: 1600px,
+  4xl: 1800px,
+);
+$grid-breakpoints: map-merge($grid-breakpoints, $new-grid-breakpoints);
+
+$new-container-max-widths: (
+  3xl: 1520px,
+  4xl: 1720px,
+);
+
+$container-max-widths: map-merge($container-max-widths, $new-container-max-widths);
+@import "scss/bootstrap.scss";
